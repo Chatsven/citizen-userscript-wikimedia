@@ -7,9 +7,9 @@
 
 **简体中文** [English](https://github.com/Chatsven/citizen-userscript-wikimedia/blob/main/README.md)
 
-此脚本允许您在维基百科和其他维基媒体项目中使用 [Citizen](https://github.com/StarCitizenTools/mediawiki-skins-Citizen) 皮肤。
+此脚本可让你在维基百科和其他维基媒体项目中使用 [Citizen](https://github.com/StarCitizenTools/mediawiki-skins-Citizen) 皮肤。
 
-本项目**不是 Citizen 的分支**，而是基于 Vector 2022 DOM 的脚本构建的 Citizen 界面。
+本项目**不是 Citizen 的分支**，而是基于 Vector 2022 DOM，用脚本实现的 Citizen 界面。
 
 <img width="3024" height="1895" alt="在维基百科条目上启用 Citizen 皮肤的效果" src="https://github.com/user-attachments/assets/dfe6670a-e49d-499e-95f4-4d14b754b595" />
 
@@ -34,29 +34,29 @@
 ### 用户脚本（Tampermonkey）
 
 1. 安装用户脚本管理器：
-    - 推荐：[Tampermonkey][Tampermonkey]
-1. **基于 Chrome / Chromium 内核浏览器：**
-    1. 务必开启“扩展程序”管理中的<strong>“开发者模式”</strong>。
-    1. 务必开启“扩展程序”管理中脚本管理器扩展的<strong>“允许运行用户脚本”</strong>。
-    1. 具体可参考 [Tampermonkey 官方指引](https://www.tampermonkey.net/faq.php#Q209)。
-1. 选择安装源：
-    - [GitHub](https://raw.githubusercontent.com/Chatsven/citizen-userscript-wikimedia/main/Citizen-UserScript/citizen-wikimedia-projects.user.js)
-1. 访问任何 `*.wikipedia.org` 或 `*.wikimedia.org` 页面即可激活脚本；**该脚本仅在 Vector 2022 皮肤上运行**。
-1. 如有需要，重启浏览器。
+   - 推荐：[Tampermonkey][Tampermonkey]
+2. **Chrome / Chromium 内核浏览器：**
+   1. 在“扩展程序”管理中开启**“开发者模式”**。
+   2. 在“扩展程序”管理中，为脚本管理器扩展开启**“允许运行用户脚本”**。
+   3. 详情请参考 [Tampermonkey 官方指引](https://www.tampermonkey.net/faq.php#Q209)。
+3. 选择安装源：
+   - [GitHub](https://raw.githubusercontent.com/Chatsven/citizen-userscript-wikimedia/main/Citizen-UserScript/citizen-wikimedia-projects.user.js)
+4. 访问任意 `*.wikipedia.org` 或 `*.wikimedia.org` 页面即可激活脚本。**该脚本仅在 Vector 2022 皮肤上运行。**
+5. 如有需要，重启浏览器。
 
 ### 视觉拓展（Expansion）
 
 1. 下载[拓展](https://github.com/Chatsven/citizen-userscript-wikimedia/releases/download/v3.00/v3.00.zip)。
-1. 解压下载的压缩包。
-1. 打开 Chrome，在地址栏输入 `chrome://extensions/`，开启“扩展程序”管理中的<strong>“开发者模式”</strong>。
-1. 点击“加载已解压的扩展程序”，选择 `Citizen-Visual-Expansion` 目录，点击“确定”即可。
-1. 访问任何 `*.wikipedia.org` 或 `*.wikimedia.org` 页面即可激活脚本；**该脚本仅在 Vector 2022 皮肤上运行，且依赖 `citizen-wikimedia-projects.user.js`**。
-1. 如有需要，重启浏览器。
+2. 解压下载的压缩包。
+3. 打开 Chrome，在地址栏输入 `chrome://extensions/`，在“扩展程序”管理中开启**“开发者模式”**。
+4. 点击**“加载已解压的扩展程序”**，选择 `Citizen-Visual-Expansion` 目录，点击**“确定”**。
+5. 访问任意 `*.wikipedia.org` 或 `*.wikimedia.org` 页面即可激活。**该脚本仅在 Vector 2022 皮肤上运行，且依赖 `citizen-wikimedia-projects.user.js`。**
+6. 如有需要，重启浏览器。
 
 ## 兼容性
 
-* 本项目仅在 ZH Wikipedia 上验证，可能与其他大多数语言存在兼容性问题。
-* 本项目可能与一些小工具存在兼容性问题，以下是已兼容的小工具：`Hotcat`。
+* 本项目仅在中文维基百科上验证过，在大多数其他语言中可能存在兼容性问题。
+* 本项目可能与部分小工具冲突。已知兼容的小工具：`Hotcat`。
 
 ## 许可
 
@@ -64,7 +64,7 @@
 
 <!-- LINK GROUP -->
 
-[Tampermonkey]: http://tampermonkey.net/ "篡改猴"
+[Tampermonkey]: https://www.tampermonkey.net/ "篡改猴"
 [Violentmonkey]: https://violentmonkey.github.io/ "暴力猴"
 [Macaque]: https://macaque.app/ "猕猴"
 [Stay]: https://apps.apple.com/cn/app/stay-for-safari-%E6%B5%8F%E8%A7%88%E5%99%A8%E4%BC%B4%E4%BE%A3/id1591620171 "Stay"
