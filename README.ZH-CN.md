@@ -17,19 +17,31 @@
 
 ## 兼容环境
 
-| 浏览器类型 | 支持的脚本管理器 |
-| :---: | :---: |
-| Chrome / Chromium 内核 [^1] | [Tampermonkey][Tampermonkey]、[Violentmonkey][Violentmonkey] |
-| Safari（全平台） | [Tampermonkey][Tampermonkey]、[Macaque][Macaque]、[Stay][Stay] |
+| 浏览器类型 | 浏览器扩展 | 支持的脚本管理器 |
+| :---: | :---: | :---: |
+| Chrome / Chromium 内核 [^1] | ✅（v3.70+） | [Tampermonkey][Tampermonkey]、[Violentmonkey][Violentmonkey] |
+| Safari（全平台） | ❌ | [Tampermonkey][Tampermonkey]、[Macaque][Macaque]、[Stay][Stay] |
 
 [^1]: [移动版除外](https://support.google.com/chrome/answer/2664769?hl=zh-Hans#zippy=%2C%E5%9C%A8%E6%89%8B%E6%9C%BA%E4%B8%8A%E5%AE%89%E8%A3%85%E6%89%A9%E5%B1%95%E7%A8%8B%E5%BA%8F)
 
 ## 安装
 
-| 浏览器类型 | 用户脚本 | 视觉拓展 |
-| :---: | :---: | :---: |
-| Chrome / Chromium 内核 | ✅ | ✅ |
-| Safari（全平台） | ✅ | ❌ |
+| 浏览器类型 | 浏览器扩展 | 用户脚本 | 视觉拓展 |
+| :---: | :---: | :---: | :---: |
+| Chrome / Chromium 内核 | ✅ | ✅ | ✅ |
+| Safari（全平台） | ❌ | ✅ | ❌ |
+
+### 浏览器扩展（推荐）
+
+自 v3.70 起，用户脚本与视觉拓展已打包为单个浏览器扩展，并内嵌字体，无需脚本管理器。
+
+1. 下载 [citizen-for-wikimedia-v3.70.zip](https://github.com/Chatsven/citizen-userscript-wikimedia/releases/download/v3.70/citizen-for-wikimedia-v3.70.zip)。
+2. 解压下载的压缩包。
+3. 打开 Chrome，在地址栏输入 `chrome://extensions/`，在“扩展程序”管理中开启**“开发者模式”**。
+4. 点击**“加载已解压的扩展程序”**，选择 `extension` 目录，点击**“确定”**。
+5. 访问任意 `*.wikipedia.org` 或 `*.wikimedia.org` 页面即可激活。**该扩展仅在 Vector 2022 皮肤上运行。**
+6. 如此前安装过用户脚本或视觉拓展，请将其停用，避免重复初始化。
+7. 如有需要，重启浏览器。
 
 ### 用户脚本（Tampermonkey）
 
@@ -45,6 +57,8 @@
 5. 如有需要，重启浏览器。
 
 ### 视觉拓展（Expansion）
+
+自 v3.70 起，视觉拓展已包含在浏览器扩展中。以下独立下载仅适用于用户脚本安装方式。
 
 1. 下载[拓展](https://github.com/Chatsven/citizen-userscript-wikimedia/releases/download/v3.00/v3.00.zip)。
 2. 解压下载的压缩包。

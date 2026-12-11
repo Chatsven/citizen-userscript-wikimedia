@@ -17,19 +17,31 @@ This project **is not a fork of Citizen**, but a Citizen-style interface built w
 
 ## Compatibility Environment
 
-| Browser Type | Supported Script Managers |
-| :---: | :---: |
-| Chrome / Chromium Kernel [^1] | [Tampermonkey][Tampermonkey], [Violentmonkey][Violentmonkey] |
-| Safari (All Platforms) | [Tampermonkey][Tampermonkey], [Macaque][Macaque], [Stay][Stay] |
+| Browser Type | Browser Extension | Supported Script Managers |
+| :---: | :---: | :---: |
+| Chrome / Chromium Kernel [^1] | ✅ (v3.70+) | [Tampermonkey][Tampermonkey], [Violentmonkey][Violentmonkey] |
+| Safari (All Platforms) | ❌ | [Tampermonkey][Tampermonkey], [Macaque][Macaque], [Stay][Stay] |
 
 [^1]: [Except on mobile](https://support.google.com/chrome/answer/2664769?hl=zh-Hans#zippy=%2C%E5%9C%A8%E6%89%8B%E6%9C%BA%E4%B8%8A%E5%AE%89%E8%A3%85%E6%89%A9%E5%B1%95%E7%A8%8B%E5%BA%8F)
 
 ## Installation
 
-| Browser Type | User Scripts | Visual Extensions |
-| :---: | :---: | :---: |
-| Chrome / Chromium Kernel | ✅ | ✅ |
-| Safari (All Platforms) | ✅ | ❌ |
+| Browser Type | Browser Extension | User Scripts | Visual Extensions |
+| :---: | :---: | :---: | :---: |
+| Chrome / Chromium Kernel | ✅ | ✅ | ✅ |
+| Safari (All Platforms) | ❌ | ✅ | ❌ |
+
+### Browser Extension (Recommended)
+
+Since v3.70, the user script and Visual Expansion are packaged into a single browser extension with bundled fonts. No script manager is required.
+
+1. Download [citizen-for-wikimedia-v3.70.zip](https://github.com/Chatsven/citizen-userscript-wikimedia/releases/download/v3.70/citizen-for-wikimedia-v3.70.zip).
+2. Unzip the downloaded archive.
+3. Open Chrome, go to `chrome://extensions/`, and enable **"Developer Mode"** under "Extensions".
+4. Click **"Load unpacked"**, select the **`extension`** folder, and click **"OK"**.
+5. Open any `*.wikipedia.org` or `*.wikimedia.org` page to activate it. **This extension only runs on the Vector 2022 skin.**
+6. If you previously installed the user script or Visual Expansion, disable them to avoid double initialization.
+7. Restart your browser if necessary.
 
 ### User Scripts (Tampermonkey)
 
@@ -45,6 +57,8 @@ This project **is not a fork of Citizen**, but a Citizen-style interface built w
 5. Restart your browser if necessary.
 
 ### Visual Expansion
+
+Visual Expansion is included in the browser extension since v3.70. The standalone download below is only needed for user script setups.
 
 1. Download the [expansion](https://github.com/Chatsven/citizen-userscript-wikimedia/releases/download/v3.00/v3.00.zip).
 2. Unzip the downloaded archive.
