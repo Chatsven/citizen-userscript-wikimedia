@@ -27,4 +27,4 @@ Wikipedia, Wiktionary, Wikisource, Wikiquote, Wikibooks, Wikivoyage, Wikiversity
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md).
+See the [releases page](https://github.com/Chatsven/citizen-userscript-wikimedia/releases).
